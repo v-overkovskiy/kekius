@@ -12,7 +12,7 @@ Crypto-native private investors, angels, syndicates and high-net-worth participa
 
 Replace the legacy prediction-market pitch with a focused private meme-round landing page for Kekius Maximus (KEKIUS). The page should turn qualified, warm traffic into a request for private terms or an allocation conversation; it must not collect funds, private keys or sensitive documents on the public page.
 
-The public offer is an aggregate $100K minimum activation, $200K hard cap, multiple investors welcome, and a proposed 60% return over 12 months subject to final agreement and investor qualification.
+The public offer is a $100K minimum and $200K maximum loan, multiple lenders are welcome, and the stated annual return is 90%, subject to the final signed agreement and investor qualification.
 
 ## Brand Personality
 
@@ -25,11 +25,11 @@ Do not resemble the old prediction-market/product pitch, generic crypto casino p
 ## Design Principles
 
 - Lead with recognition and clarity: show what KEKIUS is, the round parameters and the next action immediately.
-- Use receipts, not mythology: distinguish public market data, team-reported outcomes, proposed terms and illustrative math.
-- Make the risk legible: the page must state that meme exposure can go to zero and that capital is at risk.
+- Use receipts, not mythology: distinguish public market data, team-reported outcomes, loan terms and illustrative math.
+- Make the risk legible without a separate risk section: keep the acknowledgement in the form and the financial/legal qualification in the footer.
 - Treat imperial references as art direction, not decoration: use them to create a memorable capital-markets tone without turning the page into costume.
 - Optimize for a private conversation: the primary conversion is requesting terms, while the page stays informational and does not process funds.
 
 ## Accessibility & Inclusion
 
-Target practical WCAG AA quality: semantic heading order, strong text contrast, visible focus states, keyboard-accessible navigation/lightbox/form, explicit labels and error states, useful alt text, readable long English/Russian copy, and a `prefers-reduced-motion` path. Do not rely on color alone for claim status or risk communication.
+Target practical WCAG AA quality: semantic heading order, strong text contrast, visible focus states, keyboard-accessible navigation/lightbox/form, explicit labels and error states, useful alt text, readable Russian copy, and a `prefers-reduced-motion` path. Do not rely on color alone for claim status or risk communication.
