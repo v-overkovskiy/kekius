@@ -7,7 +7,7 @@ Blocking checklist. The landing works before these are closed, but **do not run 
 - [ ] Confirm whether `$5M` (GRIMACE) and `$4M` (SEX) mean **gross proceeds including principal** or **net profit**. The page currently assumes gross proceeds including principal (25x / 4x gross, 2,500% / 400% gross capital returned).
 - [ ] Add transaction-level proof for investor outcomes: wallet transactions, exchange statements, settlement records or signed investor confirmation. Until then both cases stay `TEAM-REPORTED`.
 - [ ] Confirm whether the stated 90% annual return is **contractual** or otherwise conditional. The words `guaranteed`, `risk-free`, `secured`, `fixed` are not used anywhere and must not be added without a signed instrument.
-- [ ] Confirm that `$100K` and `$200K` are respectively the minimum and maximum total loan amounts shown on the page, not individual ticket limits.
+- [ ] Confirm that `$10K` is the minimum individual investment, `$200K` is the maximum total loan amount, and the participant cap is 20 lenders.
 - [ ] Confirm the **use-of-funds allocation**. No percentages are published — add them only once fixed.
 
 ## Legal

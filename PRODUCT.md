@@ -12,7 +12,7 @@ Crypto-native private investors, angels, syndicates and high-net-worth participa
 
 Replace the legacy prediction-market pitch with a focused private meme-round landing page for Kekius Maximus (KEKIUS). The page should turn qualified, warm traffic into a request for private terms or an allocation conversation; it must not collect funds, private keys or sensitive documents on the public page.
 
-The public offer is a $100K minimum and $200K maximum loan, multiple lenders are welcome, and the stated annual return is 90%, subject to the final signed agreement and investor qualification.
+The public offer is a $10K minimum per lender and $200K maximum total loan, with up to 20 lenders. The stated annual return is 90%, subject to the final signed agreement and investor qualification.
 
 ## Brand Personality
 
