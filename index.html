@@ -295,17 +295,18 @@ footer .muted{color:#A2937A}
 .fdisc .tiny{color:#A2937A}
 
 /* lightbox */
-.lb{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(36,28,18,.82);backdrop-filter:blur(5px)}
+.lb{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(36,28,18,.82);backdrop-filter:blur(5px);overscroll-behavior:contain}
 .lb.show{display:flex}
-.lb-panel{background:var(--carbon-2);border:1px solid var(--gold-dim);max-width:1000px;width:100%;max-height:90vh;overflow:auto;display:grid;box-shadow:0 40px 90px -40px rgba(0,0,0,.7)}
-.lb-img{background:#EFE7D6;padding:18px;border-bottom:1px solid var(--hairline)}
-.lb-img img{margin:0 auto;max-height:56vh;width:auto;object-fit:contain}
-.lb-source{min-height:240px;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:34px;max-width:72ch;margin:0 auto;color:var(--ivory)}
+.lb [hidden]{display:none !important}
+.lb-panel{background:var(--carbon-2);border:1px solid var(--gold-dim);width:min(860px,calc(100vw - 48px));max-height:90vh;max-height:calc(100dvh - 48px);overflow:auto;display:grid;overscroll-behavior:contain}
+.lb-img{background:#EFE7D6;padding:clamp(14px,2vw,24px);border-bottom:1px solid var(--hairline);display:grid;place-items:center}
+.lb-img img{display:block;margin:0 auto;max-width:100%;max-height:min(62dvh,640px);width:auto;height:auto;object-fit:contain}
+.lb-source{width:min(100%,72ch);min-height:clamp(220px,30vh,300px);display:flex;flex-direction:column;justify-content:center;gap:14px;padding:clamp(24px,4vw,34px);box-sizing:border-box;margin:0 auto;color:var(--ivory)}
 .lb-source::before{content:"SOURCE SUMMARY";font-family:var(--display);font-size:11px;letter-spacing:.2em;color:var(--porphyry)}
 .lb-source strong{font-family:var(--display);font-size:clamp(24px,3vw,38px);line-height:1.1}
 .lb-meta{padding:24px 28px 28px;display:grid;gap:14px;justify-items:start}
 .lb-meta h3{font-size:26px}
-.lb-close{position:absolute;top:18px;right:22px;background:var(--carbon-2);border:1px solid var(--gold-dim);color:var(--ivory);padding:9px 14px;font-family:var(--display);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.lb-close{position:fixed;top:max(14px,env(safe-area-inset-top,0px));right:max(14px,env(safe-area-inset-right,0px));z-index:1;min-width:44px;min-height:44px;background:var(--carbon-2);border:1px solid var(--gold-dim);color:var(--ivory);padding:9px 14px;font-family:var(--display);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
 .lb-links{display:flex;flex-wrap:wrap;gap:12px}
 
 /* motion */
@@ -349,6 +350,16 @@ footer .muted{color:#A2937A}
   .calc-out .o{border:1px solid var(--hairline-soft);padding:14px}
   .coin{max-width:300px}
   h1{letter-spacing:.02em}
+  .lb{padding:12px;align-items:center}
+  .lb-panel{width:100%;max-height:calc(100dvh - 24px)}
+  .lb-img{padding:12px}
+  .lb-img img{max-height:calc(58dvh - 24px)}
+  .lb-meta{padding:18px 18px max(20px,env(safe-area-inset-bottom,0px))}
+  .lb-meta h3{font-size:22px;line-height:1.15}
+  .lb-close{top:max(8px,env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));width:44px;height:44px;padding:0;font-size:0;display:grid;place-items:center}
+  .lb-close::before{content:"×";font-family:var(--ui);font-size:26px;line-height:1;letter-spacing:0}
+  .lb-links{display:grid;grid-template-columns:minmax(0,1fr);width:100%;gap:8px}
+  .lb-links .btn{width:100%;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -667,9 +678,9 @@ footer .muted{color:#A2937A}
 
 <!-- ============ LIGHTBOX ============ -->
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
-  <button class="lb-close" type="button" id="lb-close" data-i18n="lb.close">Закрыть</button>
+  <button class="lb-close" type="button" id="lb-close" aria-label="Закрыть" data-i18n="lb.close">Закрыть</button>
   <div class="lb-panel">
-    <div class="lb-img"><img id="lb-img" alt=""><div id="lb-source" class="lb-source" hidden></div></div>
+    <div class="lb-img"><img id="lb-img" src="assets/token-mark.png" alt="Изображение источника"><div id="lb-source" class="lb-source" hidden></div></div>
     <div class="lb-meta">
       <span class="badge" id="lb-badge"></span>
       <h3 id="lb-title"></h3>
